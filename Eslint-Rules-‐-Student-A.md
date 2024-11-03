@@ -12,6 +12,8 @@
 
 **camelcase**
 const my_variable = 'value'; //_snakecase_
+![image](https://github.com/user-attachments/assets/f772267c-b07f-4027-bac0-cb98f6aa9d12)
+
 
 **sort-imports**
 ![image](https://github.com/user-attachments/assets/96002416-201d-4179-8700-fc2d85dcf28d)
