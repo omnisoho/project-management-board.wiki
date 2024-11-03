@@ -11,6 +11,7 @@
     },
 
 **camelcase**
+
 const my_variable = 'value'; //_snakecase_
 ![image](https://github.com/user-attachments/assets/f772267c-b07f-4027-bac0-cb98f6aa9d12)
 
