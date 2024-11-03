@@ -10,5 +10,8 @@
       'no-loop-func': 'warn', // Disallow function declarations and expressions inside loop statements
     },
 
+**camelcase**
+const my_variable = 'value'; //_snakecase_
+
 **sort-imports**
 ![image](https://github.com/user-attachments/assets/96002416-201d-4179-8700-fc2d85dcf28d)
